@@ -1,0 +1,127 @@
+/* 1. RESET E ESTILOS GERAIS */
+/* O asterisco (*) seleciona todos os elementos da página */
+* {
+    margin: 0;         /* Remove o espaço externo padrão que os navegadores colocam */
+    padding: 0;        /* Remove o espaço interno padrão */
+    box-sizing: border-box; /* Fundamental: faz com que a largura total inclua bordas e preenchimento */
+}
+
+/* O corpo (body) controla o comportamento geral da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define a fonte do texto */
+    background-color: #f0f2f5; /* Define a cor de fundo cinza clara */
+    color: #333;               /* Define a cor do texto para cinza escuro */
+    line-height: 1.6;          /* Melhora o espaçamento entre as linhas do texto */
+    
+    /* Configurações de Flexbox para organizar o site */
+    display: flex;             
+    flex-direction: column;    /* Coloca os elementos um abaixo do outro (header, main, footer) */
+    min-height: 100vh;         /* Garante que o corpo tenha pelo menos a altura total da tela */
+}
+
+/* 2. CABEÇALHO E MENU */
+header {
+    background-color: #2c3e50; /* Azul escuro profissional */
+    padding: 1rem 0;           /* Espaço em cima e embaixo do menu */
+}
+
+.menu ul {
+    display: flex;             /* Faz com que os itens da lista fiquem lado a lado */
+    justify-content: center;   /* Centraliza o menu horizontalmente */
+    list-style: none;          /* Remove as "bolinhas" padrão da lista */
+}
+
+.menu ul li {
+    margin: 0 20px;            /* Dá um espaço entre cada item do menu */
+}
+
+.menu ul li a {
+    color: white;              /* Cor branca nos links */
+    text-decoration: none;     /* Remove o sublinhado azul padrão do link */
+    font-weight: bold;         /* Deixa o texto do menu em negrito */
+    transition: color 0.3s;    /* Faz a transição de cor ser suave (0.3 segundos) */
+}
+
+/* Efeito ao passar o mouse nos links */
+.menu ul li a:hover {
+    color: #3498db;            /* Muda a cor para um azul claro ao passar o mouse */
+}
+
+/* 3. CONTEÚDO PRINCIPAL (MAIN) */
+.corpo {
+    flex: 1;                   /* Diz ao main para "esticar" e preencher todo o espaço vazio */
+    display: flex;             
+    justify-content: center;   /* Centraliza o formulário horizontalmente */
+    align-items: center;       /* Centraliza o formulário verticalmente */
+    padding: 20px;             /* Espaço para não encostar nas bordas em telas pequenas */
+}
+
+/* 4. ESTILIZAÇÃO DO FORMULÁRIO */
+.form {
+    background: white;         /* Fundo branco para o formulário */
+    padding: 30px;             /* Espaço entre a borda e o conteúdo interno */
+    border-radius: 12px;       /* Arredonda os cantos do formulário */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Cria aquela sombra suave ao redor */
+    width: 100%;               /* Faz o formulário ser responsivo */
+    max-width: 400px;          /* Impede que ele fique largo demais em telas grandes */
+}
+
+.form h2 {
+    margin-bottom: 20px;       /* Espaço entre o título e o primeiro campo */
+    text-align: center;        /* Centraliza o texto do título */
+    color: #2c3e50;            /* Cor do título igual à do cabeçalho */
+}
+
+.form p {
+    margin-bottom: 15px;       /* Espaço entre cada campo (Nome e Mensagem) */
+}
+
+/* Labels (os nomes em cima das caixas) */
+label {
+    display: block;            /* Faz a label ocupar uma linha inteira (fica acima do input) */
+    margin-bottom: 5px;        /* Espaço entre a label e a caixa de texto */
+    font-weight: 600;          /* Deixa o texto levemente mais grosso */
+}
+
+/* Caixas de entrada (input) */
+input[type="text"] {
+    width: 100%;               /* Ocupa 100% da largura do formulário */
+    padding: 12px;             /* Espaço interno para o texto não ficar "apertado" */
+    border: 1px solid #ccc;    /* Bordazinha cinza clara */
+    border-radius: 6px;        /* Arredonda um pouco os cantos do input */
+    font-size: 1rem;           /* Tamanho da letra ao digitar */
+    outline: none;             /* Tira aquela borda azul padrão do Windows/Chrome */
+}
+
+/* Estilo quando o usuário clica dentro do campo de texto */
+input[type="text"]:focus {
+    border-color: #3498db;     /* Muda a borda para azul quando clicado */
+}
+
+/* 5. BOTÃO DE ENVIAR */
+button {
+    width: 100%;               /* Botão ocupa a largura toda */
+    padding: 12px;             /* Altura do botão */
+    background-color: #3498db; /* Cor de fundo azul */
+    color: white;              /* Cor do texto branca */
+    border: none;              /* Remove a borda padrão feia do botão */
+    border-radius: 6px;        /* Arredonda os cantos */
+    font-size: 1rem;           /* Tamanho do texto */
+    font-weight: bold;         /* Texto em negrito */
+    cursor: pointer;           /* Faz aparecer a "mãozinha" ao passar o mouse */
+    transition: background 0.3s; /* Transição suave na cor de fundo */
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+    background-color: #2980b9; /* Azul um pouco mais escuro quando passa o mouse */
+}
+
+/* 6. RODAPÉ (FOOTER) */
+footer {
+    background-color: #2c3e50; /* Mesma cor do cabeçalho */
+    color: white;              /* Texto branco */
+    text-align: center;        /* Centraliza o texto */
+    padding: 15px 0;           /* Espaço em cima e embaixo do texto */
+    font-size: 0.9rem;         /* Texto um pouco menor que o padrão */
+}
